@@ -1,0 +1,41 @@
+id_producto,nombre,id_categoria,precio,stock
+1,Audífonos Bluetooth,1,799,173
+2,Cargador USB-C,1,249,38
+3,Teclado mecánico,1,1299,16
+4,Mouse inalámbrico,1,449,199
+5,Bocina portátil,1,899,80
+6,Webcam HD,1,699,72
+7,Power bank,1,599,67
+8,Smartwatch,1,1899,45
+9,Lámpara LED,2,329,198
+10,Juego de sábanas,2,599,36
+11,Cafetera,2,1099,183
+12,Organizador,2,199,199
+13,Licuadora,2,849,149
+14,Set de cuchillos,2,749,32
+15,Cojín decorativo,2,159,161
+16,Aspiradora,2,2299,118
+17,Tapete de yoga,3,349,18
+18,Mancuernas 5kg,3,499,17
+19,Balón de fútbol,3,299,33
+20,Cuerda para saltar,3,129,65
+21,Botella térmica,3,279,69
+22,Banda elástica,3,189,139
+23,Mochila deportiva,3,549,164
+24,Guantes de gimnasio,3,229,16
+25,Estadística básica,4,389,153
+26,SQL en la práctica,4,459,60
+27,Python para datos,4,499,193
+28,Historia de México,4,329,176
+29,Novela policiaca,4,249,189
+30,Finanzas personales,4,299,149
+31,Diseño de bases de datos,4,519,117
+32,Ciencia de datos,4,559,66
+33,Playera básica,5,199,124
+34,Jeans,5,699,160
+35,Sudadera,5,599,81
+36,Tenis urbanos,5,1199,11
+37,Gorra,5,179,50
+38,Chamarra,5,1399,188
+39,Calcetines (3 pares),5,149,118
+40,Bufanda,5,249,97
